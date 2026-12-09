@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Best Excuse Wins.
 
-One line: the funniest excuse for missing a deadline. The code
+One line: the funniest excuse for missing a deadline, said out loud. The code
 compiled on the first try, which no honest developer can ignore,
-so the deadline week went into investigating that instead.
+so the deadline week went into investigating that mystery instead.
 """
 import os
 
